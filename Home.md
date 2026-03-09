@@ -8,8 +8,7 @@ altre mentre la
 dificultat d’
 aquests augmenta gradualment amb el temps. L’objectiu del jugador és aconseguir
 completar el màxim nombre de minijocs consecutius i així aconseguir major puntuació.
-
-
+<img width="1022" height="558" alt="image" src="https://github.com/user-attachments/assets/8099409b-fee3-42eb-8f40-65b272d667ef" />
 * **Gènere:** Joc Arcade de minijocs
 * **Plataforma de desenvolupament:** Unity - Enfocat a dispositius mòbils Android / iOS
 * **Mode de joc:** Individual
