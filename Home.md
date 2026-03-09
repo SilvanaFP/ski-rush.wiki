@@ -1,4 +1,4 @@
-# Benvinguts a SKI RUSH!
+> # Benvinguts a SKI RUSH!
 
 Ski Rush és un videojoc arcade per a dispositius mòbils basat en una col·lecció de minijocs ràpids
 ambientats en una estació d’esquí durant la temporada d’hivern. El jugador ha de superar els
