@@ -8,3 +8,4 @@ preparada. Els jocs estan dividits en 4 mecàniques principals:
 * **Trace:** Seguir una línea o forma a la pantalla amb el dit.
 * **Wipe:** Lliscar el dit ràpidament per netejar/eliminar alguna cosa.
 * **Tap:** Tocar breument la pantalla amb el dit per seleccionar/activar alguna cosa.
+<img width="697" height="463" alt="image" src="https://github.com/user-attachments/assets/4d6fbf38-7deb-4fbb-abd1-c80f3c2721cd" />
