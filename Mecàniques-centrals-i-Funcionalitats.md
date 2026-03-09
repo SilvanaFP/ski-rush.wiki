@@ -6,5 +6,5 @@ preparada. Els jocs estan dividits en 4 mecàniques principals:
 
 * **Drag:** Arrossegar un objecte des-de un punt X a un punt Y mantenint el dit pressionat a la pantalla.
 * **Trace:** Seguir una línea o forma a la pantalla amb el dit.
-* ** Wipe:** Lliscar el dit ràpidament per netejar/eliminar alguna cosa.
+* **Wipe:** Lliscar el dit ràpidament per netejar/eliminar alguna cosa.
 * **Tap:** Tocar breument la pantalla amb el dit per seleccionar/activar alguna cosa.
